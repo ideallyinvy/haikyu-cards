@@ -363,10 +363,12 @@ bot = CardBot()
     app_commands.Choice(name="P",       value="P")
 ])
 @app_commands.choices(set_code=[
-    app_commands.Choice(name="The Dumpster Battle",         value="P01"),
-    app_commands.Choice(name="Karasuno Starter Deck",       value="D01"),
-    app_commands.Choice(name="Nekoma Starter Deck",         value="D02"),
-    app_commands.Choice(name="Promos",                      value="PR")
+    app_commands.Choice(name="P01 – The Dumpster Battle",       value="P01"),
+    app_commands.Choice(name="P02 – The Greatest Contender",    value="P02"),
+    app_commands.Choice(name="D01 – Karasuno Starter Deck",     value="D01"),
+    app_commands.Choice(name="D02 – Nekoma Starter Deck",       value="D02"),
+    app_commands.Choice(name="D03 – Inarizaki Starter Deck",    value="D03"),
+    app_commands.Choice(name="PR – Promos",                     value="PR"),
 ])
 
 async def card_slash(
@@ -464,11 +466,13 @@ DECKLIST_RARITY_OPTIONS = [
     discord.SelectOption(label="P",   value="P"),
 ]
 DECKLIST_SET_OPTIONS = [
-    discord.SelectOption(label="None",                  value="none"),
-    discord.SelectOption(label="The Dumpster Battle",    value="P01"),
-    discord.SelectOption(label="Karasuno Starter Deck",  value="D01"),
-    discord.SelectOption(label="Nekoma Starter Deck",    value="D02"),
-    discord.SelectOption(label="Promos",                 value="PR"),
+    discord.SelectOption(label="None",                          value="none"),
+    discord.SelectOption(label="P01 – The Dumpster Battle",     value="P01"),
+    discord.SelectOption(label="P02 – The Greatest Contender",  value="P02"),
+    discord.SelectOption(label="D01 – Karasuno Starter Deck",   value="D01"),
+    discord.SelectOption(label="D02 – Nekoma Starter Deck",     value="D02"),
+    discord.SelectOption(label="D03 – Inarizaki Starter Deck",  value="D03"),
+    discord.SelectOption(label="PR – Promos",                   value="PR"),
 ]
 
 
